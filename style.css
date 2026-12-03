@@ -66,3 +66,59 @@ p {
     line-height: 1.6;
     font-size: 1.05em;
 }
+
+.slider-wrapper {
+    position: relative;
+    max-width: 400px; /* Ajusta el ancho máximo de tu slider si lo quieres más grande o pequeño */
+    margin: 30px auto;
+}
+
+.slider {
+    display: flex;
+    aspect-ratio: 1 / 1; /* Esto hace que el contenedor sea perfectamente CUADRADO */
+    overflow-x: hidden; /* Cambiado a auto para que permita deslizar o usar la barra de desplazamiento */
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    border: 4px solid #ff00ff; /* Marco neón a juego con tu estilo */
+    background-color: #000000;
+    box-shadow: 6px 6px 0px #00ffff; /* Sombra estilo 2000 */
+}
+
+.slider img {
+    width: 100%;
+    height: 100%;
+    flex: 0 0 100%;
+    scroll-snap-align: start;
+    object-fit: cover;
+    margin: 0; /* Anula el margen de 25px del Pou */
+    border: none; /* Anula el borde doble del Pou */
+    padding: 0;
+    box-shadow: none;
+}
+
+.slider-nav {
+    display: flex;
+    column-gap: 10px;
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1;
+    background-color: rgba(0, 0, 0, 0.4); /* Fondo semitransparente para ver los botoncitos */
+    padding: 5px 10px;
+    border: 1px #ffffff;
+}
+
+.slider-nav a {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: #ffffff;
+    opacity: 0.6;
+    transition: opacity ease 250ms;
+}
+
+.slider-nav a:hover {
+    opacity: 1;
+    background-color: #ff00ff;
+}
