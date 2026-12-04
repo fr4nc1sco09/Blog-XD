@@ -2,7 +2,7 @@
 body {
     background-color: #000033;
     background-image: radial-gradient(#00ffff 1px, transparent 1px),
-                      radial-gradient(#ff00ff 1px, #18284b 1px);
+                      radial-gradient(#1100ff 1px, #18284b 1px);
     background-size: 40px 40px;
     background-position: 0 0, 20px 20px;
     color: #00ff00; /* Verde terminal clásico */
