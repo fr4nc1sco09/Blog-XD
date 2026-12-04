@@ -2,7 +2,7 @@
 body {
     background-color: #000033;
     background-image: radial-gradient(#00ffff 1px, transparent 1px),
-                      radial-gradient(#ff00ff 1px, #000033 1px);
+                      radial-gradient(#ff00ff 1px, #18284b 1px);
     background-size: 40px 40px;
     background-position: 0 0, 20px 20px;
     color: #00ff00; /* Verde terminal clásico */
@@ -10,19 +10,23 @@ body {
     max-width: 750px;
     margin: 20px auto;
     padding: 20px;
-    border: 5px ridge #ff00ff; /* Borde 3D clásico de los 2000 */
+    border: 5px ridge #083569; /* Borde 3D clásico de los 2000 */
     box-shadow: 10px 10px 0px #00ffff;
     background-clip: padding-box;
 }
 
 /* Caja interna sólida para que el texto se lea bien sobre el fondo */
 html {
-    background-color: #00001a;
+  background-image: url('https://github.com/fr4nc1sco09/Blog-XD/blob/main/fondo.jpg?raw=true');
+    background-size: cover;         /* Cubre toda la pantalla */
+    background-position: center;    /* Centra la imagen */
+    background-attachment: fixed;   /* No se mueve al bajar */
+    background-repeat: no-repeat;
 }
 
 /* Título principal estilo banner llamativo */
 h1 {
-    background: linear-gradient(90deg, #ff00ff, #00ffff, #ffff00);
+    background: linear-gradient(90deg, #171977, #75f1f1, #0c3161);
     color: #000000;
     text-align: center;
     font-size: 3em;
@@ -38,15 +42,15 @@ h1 {
 img {
     display: block;
     margin: 25px auto;
-    border: 6px double #ffff00;
+    border: 6px double #00c3ff;
     padding: 5px;
-    background-color: #ff00ff;
+    background-color: #2600ff;
     box-shadow: 6px 6px 0px #000000;
 }
 
 /* Subtítulos con barra de color neón */
 h2 {
-    background-color: #ff00ff;
+    background-color: #006eff;
     color: #ffff00;
     padding: 8px 12px;
     border-left: 10px solid #00ffff;
@@ -80,7 +84,7 @@ p {
     overflow-y: hidden;
     scroll-snap-type: x mandatory;
     scroll-behavior: smooth;
-    border: 4px solid #ff00ff; /* Marco neón a juego con tu estilo */
+    border: 4px solid #4c00ff; /* Marco neón a juego con tu estilo */
     background-color: #000000;
     box-shadow: 6px 6px 0px #00ffff; /* Sombra estilo 2000 */
     scrollbar-width: none; /* Para Firefox */
